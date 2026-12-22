@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/pieczatka/_next/static/chunks/35o0jpc-bo8cz.js"
+3:"/pieczatka/_next/static/chunks/2t4_ussxal02r.js"
+4:I[39756,["$2","$3"],"default"]
+5:"/pieczatka/_next/static/chunks/2t7527l6uqbl2.js"
+6:I[58298,["$2","$3","$5"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:"/pieczatka/_next/static/chunks/0ume0mxx85yl2.js"
+9:I[22016,["$2","$3","$8"],""]
+a:I[38286,["$2","$3","$8"],"Logo"]
+b:I[40013,["$2","$3"],"DemoBar"]
+f:I[47257,["$2","$3"],"ClientPageRoot"]
+10:"/pieczatka/_next/static/chunks/08zh8dckalxsh.js"
+11:I[74469,["$2","$3","$10"],"default"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1d:I[68027,["$2","$3"],"default",1]
+:HL["/pieczatka/_next/static/chunks/28nlayour152t.css","style"]
+:HL["/pieczatka/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/125b6750c58ce347-s.p.1icgra-w5i50b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/2a04751c893bf294-s.p.1rgnod-3esatf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pieczatka/_next/static/media/f7095de3000afb68-s.p.2ytmazkdrg7t9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"Component":"$11","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@12","$@13"]}}],[["$","script","script-0",{"src":"/pieczatka/_next/static/chunks/08zh8dckalxsh.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"zapomnialem-hasla","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","zapomnialem-hasla",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/pieczatka/_next/static/chunks/28nlayour152t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/pieczatka/_next/static/chunks/35o0jpc-bo8cz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/pieczatka/_next/static/chunks/2t4_ussxal02r.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pl","className":"_2r-lLq_variable _3UCl3a_variable whFila_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col font-sans","children":[["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/pieczatka/_next/static/chunks/2t7527l6uqbl2.js","async":true,"nonce":"$undefined"}]],"template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-6 py-16 text-center","children":[["$","$L9",null,{"href":"/","className":"mx-auto mb-12","children":["$","$La",null,{}]}],["$","p",null,{"className":"font-serif text-[96px] italic leading-none text-gold/70","children":"404"}],["$","h1",null,{"className":"mt-6 font-serif text-[36px] leading-tight tracking-tight","children":"Tej strony tu nie ma"}],["$","p",null,{"className":"mt-3 text-muted","children":"Link mógł się zmienić albo lokal zakończył program. Jeśli to Twoja karta — poproś obsługę o nowy kod QR."}],["$","div",null,{"className":"mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center","children":[["$","$L9",null,{"href":"/","className":"btn-gold inline-flex min-h-12 items-center justify-center rounded-full px-6 font-medium","children":"Strona główna"}],["$","$L9",null,{"href":"/logowanie","className":"inline-flex min-h-12 items-center justify-center rounded-full border border-ink/10 px-6 text-ink hover:border-ink/20","children":"Panel lokalu"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lb",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/pieczatka/_next/static/chunks/28nlayour152t.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"kVTp8w5f58yrskN8pVWhP"}
+d:C
+12:{}
+13:"$e:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5efe4"}]]
+1e:I[27201,["$2","$3"],"IconMark"]
+16:null
+1c:[["$","title","0",{"children":"Pieczątka — karta stałego klienta w telefonie"}],["$","meta","1",{"name":"description","content":"Cyfrowa karta stałego klienta dla kawiarni, barberów i salonów we Wrocławiu i całej Polsce. Bez aplikacji i bez papieru — 30 dni za darmo."}],["$","meta","2",{"name":"application-name","content":"Pieczątka"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Pieczątka"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","7",{"property":"og:title","content":"Pieczątka — karta stałego klienta w telefonie"}],["$","meta","8",{"property":"og:description","content":"Cyfrowa karta stałego klienta dla kawiarni, barberów i salonów we Wrocławiu i całej Polsce. Bez aplikacji i bez papieru — 30 dni za darmo."}],["$","meta","9",{"property":"og:url","content":"https://valik3884.github.io/pieczatka/"}],["$","meta","10",{"property":"og:site_name","content":"Pieczątka"}],["$","meta","11",{"property":"og:locale","content":"pl_PL"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Pieczątka — karta stałego klienta w telefonie"}],["$","meta","15",{"name":"twitter:description","content":"Cyfrowa karta stałego klienta dla kawiarni, barberów i salonów we Wrocławiu i całej Polsce. Bez aplikacji i bez papieru — 30 dni za darmo."}],["$","link","16",{"rel":"icon","href":"/pieczatka/icon.svg"}],["$","link","17",{"rel":"apple-touch-icon","href":"/pieczatka/icon.svg"}],["$","$L1e","18",{}]]
